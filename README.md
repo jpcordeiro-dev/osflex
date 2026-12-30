@@ -83,6 +83,8 @@ As rotas são divididas em blueprints, um por módulo. As regras de negócio fic
 
 Fui o único desenvolvedor do projeto, do levantamento das regras com a assistência técnica à interface, ao banco de dados, às integrações e à publicação. Trabalhar também na bancada me ajudou a entender o processo antes de transformá-lo em sistema.
 
+O desenvolvimento foi assistido por IA, com o Claude Code. Defini as regras de negócio e as prioridades, acompanhei as entregas e usei os testes automatizados e a rotina da assistência técnica para validar o resultado.
+
 ## Contato
 
 João Paulo Cordeiro · [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-paulo-da-silva-cordeiro-575b5b296)
